@@ -48,4 +48,4 @@ Each stage file has its own paste markers:
 - `07-build.md` — paste the task description, accepted spec, and accepted plan
 - `08-build-audit.md` — paste the task description and the build diff or output
 
-Follow the stage sequence in [00-README.md](00-README.md). Use a separate AI chat or model for auditing stages where possible.
+Follow the stage sequence in [README.md](README.md). Use a separate AI chat or model for auditing stages where possible.
