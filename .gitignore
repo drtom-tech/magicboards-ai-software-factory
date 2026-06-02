@@ -17,3 +17,6 @@
 
 # Local factory working files
 software-factory/
+
+# Auto-added by publish_codesight_for_cloud.py
+**/desktop.ini
